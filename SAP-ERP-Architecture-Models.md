@@ -28,4 +28,4 @@ Database component is installed in other system/server
 
 ## SAP R/3 ARCHITECTURE
 
-`<src="https://drive.google.com/drive/u/1/folders/1MYeISGAnUNNwjo2FYvqIUINu6qN7rWPl">`
+<src="https://drive.google.com/drive/u/1/folders/1MYeISGAnUNNwjo2FYvqIUINu6qN7rWPl">
