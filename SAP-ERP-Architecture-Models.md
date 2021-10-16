@@ -15,4 +15,4 @@ SAP R/2 is a Two Layer Architecture application in which all three components Pr
 In R/2, Presentation component is installed in one System/Server and
 Application component and Database component is installed in other system/server.
 
-![https://sapabaphr.files.wordpress.com/2011/11/1182.jpg](R/2 : 2 – Tier Architecture)
+![R/2 : 2 – Tier Architecture](https://sapabaphr.files.wordpress.com/2011/11/1182.jpg)
