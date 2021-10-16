@@ -69,6 +69,7 @@ Message wp: it acts as a mediator between two application servers which will bal
 Gateway wp: it helps the sap r/3 system to communicate with external application (non-sap or sap system) which are remotely located with the help of tcp/ip of cpi-c (common programming interface – communication).
 
 Work process is also called application services.
+
 [A work process consists of two software processors.](https://drive.google.com/file/d/1RBo3n_CZEsVZLz6g4VyA_HT2qeiGOjWr/view?usp=sharing)
 
 
