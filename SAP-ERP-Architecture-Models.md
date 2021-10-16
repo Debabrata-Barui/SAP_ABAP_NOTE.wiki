@@ -16,3 +16,10 @@ In R/2, Presentation component is installed in one System/Server and
 Application component and Database component is installed in other system/server.
 
 ![R/2 : 2 – Tier Architecture](https://sapabaphr.files.wordpress.com/2011/11/1182.jpg)
+
+### R/3 : 3 - Tier Architecture
+SAP R/3 is a Three Layer Architecture application in which all three components Presentation, Application and Database are installed in three systems/Servers.
+In R/3, Presentation component is installed in one System/Server and
+Application component is installed in other system/server
+Database component is installed in other system/server
+![R/3 : 3 - Tier Architecture](https://sapabaphr.files.wordpress.com/2011/11/1191.jpg)
