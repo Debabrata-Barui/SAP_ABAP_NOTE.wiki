@@ -26,7 +26,7 @@ Database component is installed in other system/server
 ![R/3 : 3 - Tier Architecture](https://sapabaphr.files.wordpress.com/2011/11/1191.jpg)
 
 
-## [SAP R/3 Architecture Details](https://drive.google.com/file/d/1wva7O2-s_EQirMddDduXXmVYsOkxiUMe/view?usp=sharing)
+## [SAP R/3 Architecture in Detail](https://drive.google.com/file/d/1wva7O2-s_EQirMddDduXXmVYsOkxiUMe/view?usp=sharing)
 
 ### It consists of three servers.
 1. Presentation server
