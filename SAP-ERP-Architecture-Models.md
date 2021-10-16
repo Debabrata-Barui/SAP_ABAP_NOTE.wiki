@@ -72,5 +72,22 @@ Work process is also called application services.
 
 [A work process consists of two software processors.](https://drive.google.com/file/d/1RBo3n_CZEsVZLz6g4VyA_HT2qeiGOjWr/view?usp=sharing)
 
+Screen processor:
+It executes a screen and makes the user to enter valid data on to it. If the user enters the invalid data in the fields then the screen processor will display an error message so that the user can enter the valid data.
+
+Abap/4 processor:
+The screen processor gives a valid data to the abap/4 processor then the abap/4 porcesser takes these valid data and executes the
+Actual processing logic of abap/4 apllication during which abap/4 processor interacts with database. Interfaces in order to get the data from database tables for further process.
+
+Database interface:
+It is the place where the information stored. It stores application data such as customer and transaction data and also stores customizing, configuring, historical and statistical data.
+In addition to this, all programs of sap and customer are stored in database.
+There are 3 ways to configure sap r/3 system.
+1. Central configuration
+2. 2- tier configuration
+3. 3- tier configuration
+In central configuration, all the three layers are installed in a single pc.
+In 2-tier configuration, any of the two servers are installed in one pc and the another server on another pc.
+In 3-tier configuration, all the three servers are installed separately on separate systems.
 
 
