@@ -8,4 +8,11 @@ Here, "R" stands for Real Time Data Processing.
 ### R/1 : 1 - Tier Architecture
 SAP R/1 is a Single Layer Architecture application in which all three components Presentation, Application and Database are merged and installed in one system/Server.
 
-![SAP R/3 Architecture Photo](https://sapabaphr.files.wordpress.com/2011/11/1172.jpg)
+![R/1 : 1 – Tier Architecture](https://sapabaphr.files.wordpress.com/2011/11/1172.jpg)
+
+### R/2 : 2 - Tier Architecture
+SAP R/2 is a Two Layer Architecture application in which all three components Presentation, Application and Database are merged and installed in two systems/Servers.
+In R/2, Presentation component is installed in one System/Server and
+Application component and Database component is installed in other system/server.
+
+![https://sapabaphr.files.wordpress.com/2011/11/1182.jpg](R/2 : 2 – Tier Architecture)
