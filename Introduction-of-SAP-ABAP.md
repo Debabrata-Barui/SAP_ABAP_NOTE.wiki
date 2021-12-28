@@ -1,6 +1,3 @@
-Welcome to the SAP_ABAP_NOTE wiki!
-# SAP ABAP NOTE
-
 ### What is ERP ? What is SAP and why SAP ?
 SAP Software is a ERP( Enterprise Resource Planing) solution, through which large and medium scale companies can manage their business. SAP Software is produced by a German based company SAP.
 SAP Company: SAP Company, founded in 1972 in Germany by five former employees of IBM, namely, Dietmar Hopp, Klaus Tschira, Hans-Werner Hector, Hasso Plattner, and Claus Wellenreuther and they released standard versions called R1 and R2 in the early days, and they released 3-tier architecture R3 in 1990`s which was very successful.
