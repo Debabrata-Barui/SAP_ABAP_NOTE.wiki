@@ -10,7 +10,7 @@ Ex: SE38 for ABAP Editor
 ### Comments in SAP ABAP
 You can place comments in SAP ABAP by using two kinds of symbols.
 
-* This is a comment with * symbol
+'*' This is a comment with * symbol
 
 SOME ABAP STATEMENT . "This is another way of commenting in sap abap with " symbol
 
